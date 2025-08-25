@@ -1,0 +1,8 @@
+﻿  SceneManager.cpp
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(223,16): warning C4018: '<': signed/unsigned mismatch
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(383,30): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(400,30): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(848,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(955,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(980,35): warning C4305: 'argument': truncation from 'double' to 'float'
+  7-1_FinalProjectMilestones.vcxproj -> C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Debug\7-1_FinalProjectMilestones.exe

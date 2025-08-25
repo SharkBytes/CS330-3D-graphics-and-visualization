@@ -1,0 +1,13 @@
+﻿  SceneManager.cpp
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(225,16): warning C4018: '<': signed/unsigned mismatch
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(401,27): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(879,22): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(988,29): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(988,23): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(988,17): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1013,29): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1013,23): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1013,17): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1043,22): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1068,22): warning C4305: 'argument': truncation from 'double' to 'float'
+  7-1_FinalProjectMilestones.vcxproj -> C:\Users\shark\Downloads\CS330Content\Projects\7-1_FinalProjectMilestones\Debug\7-1_FinalProjectMilestones.exe
